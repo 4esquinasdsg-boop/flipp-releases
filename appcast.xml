@@ -25,6 +25,34 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.7.8 - Envio a Loggro revisado e impuesto de Siigo por nombre de la cuenta -->
+    <item>
+      <title>v4.7.8 - Envio a Loggro revisado e impuesto de Siigo por nombre de la cuenta</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.7.8</h2>
+        <ul>
+          <li>Loggro (envio por API): el envio se reviso contra la documentacion oficial de Loggro. Flipp distingue ahora un comprobante "recibido" de uno "contabilizado" y lo confirma consultando a Loggro; antes daba por contabilizado todo lo que Loggro recibia. Lo recibido sin confirmar se ve en ambar en la factura.</li>
+          <li>Loggro: la configuracion tiene "Probar conexion", que solo necesita el token y muestra a que compania pertenece. El servidor se elige de una lista (Produccion o Pruebas de Loggro) y lo que casi nadie necesita queda en "Opciones avanzadas", incluido un concepto distinto por cuenta.</li>
+          <li>Loggro: el envio solo se detiene por lo que el usuario puede corregir, y dice como. Las diferencias de centavos las ajusta Flipp y lo avisa en el borrador. Se puede elegir la fecha contable y volver a validar sin cerrar la ventana.</li>
+          <li>Siigo (compras por API): el impuesto de Siigo se elige por el nombre de la cuenta. Si el nombre senala un solo impuesto, el IVA viaja con el sin preguntar; si lo guardado para la empresa contradice el nombre, Flipp lo pregunta una vez en "Configurar una vez" con su propuesta.</li>
+          <li>Siigo: el producto muestra en que grupo de inventario lo contabiliza Siigo, y el detalle de la factura avisa que Siigo usa la cuenta de ese grupo y no la elegida en Flipp.</li>
+          <li>Siigo: las facturas con una linea gravada solo en parte y otra con la base redondeada por el proveedor (caso Comcel) ya se envian con una fila por item.</li>
+          <li>Causacion: en compras de aseo, vigilancia y servicios temporales con IVA sobre AIU, la ReteFuente y la ReteICA se liquidan sobre la misma base del IVA. Con otro concepto de retencion la base sigue siendo todo el valor. "Impuestos del item" dice sobre que base se calcula cada retencion.</li>
+          <li>Syscafe: el tipo de comprobante (FV1, FC1...) sale de lo que es el documento, aunque la empresa haya cambiado los codigos de fabrica. Antes las ventas podian salir como ajustes.</li>
+          <li>Libros: el Reporte de IVA puede mostrar en su propia fila las cuentas de compra o gasto que la empresa elija. Los asientos y los totales no cambian.</li>
+          <li>Nomina: las EPS, fondos, ARL y cajas se exportan sin digito de verificacion en todos los formatos.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Mon, 30 Nov 2026 12:12:40 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.7.8/flipp-setup.exe"
+        sparkle:version="4.7.8"
+        sparkle:shortVersionString="4.7.8"
+        sparkle:dsaSignature="MD0CHAshlrZYNR3sENnPUQH93yFOxnX8/QvDH3CHeY8CHQChpca6Om4VQeLIYF7+gZLE1NdKIBswdI7cJQy7"
+        length="30426486"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.7.7 - Inventario en Siigo PYME: el producto trae su cuenta -->
     <item>
       <title>v4.7.7 - Inventario en Siigo PYME: el producto trae su cuenta</title>
