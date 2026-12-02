@@ -25,6 +25,31 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.7.9 - Estado Enviada y enlace al PDF en Siigo -->
+    <item>
+      <title>v4.7.9 - Estado Enviada y enlace al PDF en Siigo</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.7.9</h2>
+        <ul>
+          <li>Facturas: nuevo estado "Enviada" para las facturas que ya estan en el programa contable. Se marca a mano o al exportar (casilla "Marcar como enviadas al exportar" del menu Exportar), y un solo filtro "Envio" separa las enviadas de las que faltan, sin importar por donde se enviaron.</li>
+          <li>Siigo: opcion "Enlace al PDF en las observaciones". Cada compra y nota credito recibida llega a Siigo con un enlace para ver su PDF, ya que Siigo no recibe adjuntos por la conexion.</li>
+          <li>Siigo: una factura se puede asociar a mano con una compra que ya esta en Siigo. La factura del proveedor usa el prefijo de su resolucion, y se puede fijar un prefijo por proveedor.</li>
+          <li>Causacion: en una factura mixta, los items sin regla propia toman la ReteFuente de la regla por NIT del tercero.</li>
+          <li>World Office: WO Compras y Ventas conservan el reparto de un item entre varios centros de costo.</li>
+          <li>Descarga DIAN: el historial avisa cuando la descarga trae documentos de otro NIT. La barra de sincronizacion queda solo con Descargar y Mas opciones.</li>
+          <li>Reportes: Precios de compra lista las facturas de cada producto y muestra el codigo interno.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 02 Dec 2026 00:45:35 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.7.9/flipp-setup.exe"
+        sparkle:version="4.7.9"
+        sparkle:shortVersionString="4.7.9"
+        sparkle:dsaSignature="MD0CHQCsbsNm4N5LZIhhTJdmABVTU8EYSSX5HC+NCcaRAhwnKlKG849paPCxNSWVpAY4i1evXkU0fBXp4iW1"
+        length="30464604"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.7.8 - Envio a Loggro revisado e impuesto de Siigo por nombre de la cuenta -->
     <item>
       <title>v4.7.8 - Envio a Loggro revisado e impuesto de Siigo por nombre de la cuenta</title>
