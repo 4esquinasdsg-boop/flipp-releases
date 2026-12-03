@@ -25,6 +25,40 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.8.0 - IVA de productos regalados por empresa y lectura de facturas revisada -->
+    <item>
+      <title>v4.8.0 - IVA de productos regalados por empresa y lectura de facturas revisada</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.8.0</h2>
+        <ul>
+          <li>Causacion: opcion por empresa "Causar todo el IVA de la factura" (Configuracion, Compras, IVA de productos regalados), apagada de entrada. Cuando el proveedor regala productos y asume su IVA con un descuento de la misma factura, la empresa elige si causa solo el IVA pagado, como hasta ahora, o todo el IVA de la factura, que es el que reporta la DIAN. El total y la cuenta por pagar no cambian.</li>
+          <li>IVA a la vista: el detalle de la factura muestra el IVA de la factura (el que reporta la DIAN) y el IVA de los regalos que asume el proveedor, y dice si se causa. Reportes y su Excel traen los dos valores y la seccion "IVA de compras frente a la DIAN".</li>
+          <li>Lectura de facturas: tres casos de compras que se leian con un valor distinto del total a pagar quedan corregidos: el flete que cada linea declara y el encabezado repite, el regalo sin descuento con total 0 y el impuesto de linea sin codigo que el total no incluye. Las facturas de esos casos que ya estaban guardadas se leen bien al abrirlas; si ya estaban causadas, su valor cambia al actualizar.</li>
+          <li>Facturas: al abrir una compra guardada con una lectura antigua de su XML, Flipp la vuelve a leer y la muestra corregida. La relectura conserva la nota, el vencimiento y la factura de referencia.</li>
+          <li>Facturas: una factura que no se puede calcular ya no deja vacios los filtros por estado. El filtro la deja por fuera, lo dice y permite ver cuales son y volver a calcularlas.</li>
+          <li>Siigo (compras por API): cuando la tarifa del impuesto de Siigo es la causada, Flipp cuadra los valores de la compra sin frenar la factura. Una compra a cuentas de activos fijos se puede enviar eligiendo el activo fijo de Siigo.</li>
+          <li>Siigo: el impuesto elegido en una factura queda para toda la empresa. Los impuestos se reconocen tambien por sus abreviaturas (PN, PJ, S/s, Arrdo) y nunca se propone uno de persona juridica para una cuenta de persona natural.</li>
+          <li>Siigo: casillas "Exigir centro de costo para enviar" y "Exigir bodega para enviar", apagadas de entrada. La regla de un codigo que el proveedor reutilizo en otro producto ya no se aplica: la linea queda por revisar.</li>
+          <li>Detalle de la factura: el item sin producto dice a que cuenta va, y el reparto de centros de costo se puede escribir en porcentajes.</li>
+          <li>World Office: opcion para usar siempre una forma de pago en compras o en ventas, y contenido de "Encab: Nota" configurable. Las notas contables ya no se detienen por un centavo de redondeo.</li>
+          <li>Oracle: lineas de gasto para el IVA al gasto y las retenciones asumidas, orden de compra asociada por importes y opcion para tomar la ciudad que reporta el proveedor.</li>
+          <li>Nomina: un XML que no cuadra se puede exportar llevando la diferencia a una cuenta elegida. En Delta cada linea lleva su tercero.</li>
+          <li>Libros: las cuentas aparte del Reporte de IVA tambien separan lo no gravado. Los totales no cambian.</li>
+          <li>Reportes: Precios de compra agrupa por el codigo interno y exporta a Excel.</li>
+          <li>Siigo PYME: si no se puede guardar en Documentos, la exportacion ofrece otra carpeta y dice el motivo.</li>
+          <li>Causacion: "Cada tarifa en su cuenta" respeta la regla de item que tambien fija la cuenta del IVA.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Thu, 03 Dec 2026 14:23:30 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.8.0/flipp-setup.exe"
+        sparkle:version="4.8.0"
+        sparkle:shortVersionString="4.8.0"
+        sparkle:dsaSignature="MD0CHFkAcT1lJknqbMzr6wmZ4Dbn+IC62VTr2wm1cigCHQClKcmy2mZSZWzjF0AoqTS1lHeA+cSaf0RxMkhn"
+        length="30592732"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.7.9 - Estado Enviada y enlace al PDF en Siigo -->
     <item>
       <title>v4.7.9 - Estado Enviada y enlace al PDF en Siigo</title>
