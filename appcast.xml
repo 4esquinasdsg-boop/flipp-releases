@@ -25,6 +25,31 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.8.1 - Plantilla de ventas en Excel y autorrenta desde la base minima -->
+    <item>
+      <title>v4.8.1 - Plantilla de ventas en Excel y autorrenta desde la base minima</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.8.1</h2>
+        <ul>
+          <li>Ventas sin XML: nueva plantilla de ventas en Excel para importarlas desde Descargar, Archivos.</li>
+          <li>Lectura de facturas: un descuento de linea de un peso o menos ya no se resta dos veces, y la factura se lee igual recien importada que al volver a abrirla.</li>
+          <li>Causacion: cada empresa puede causar la autorrenta de sus ventas solo desde la base minima.</li>
+          <li>Importar Excel: un archivo guardado con el estilo "millares" ya se importa, y los errores al leer un Excel salen en espanol.</li>
+          <li>Oracle: una factura con propina, tasa aeroportuaria u otro cargo ya se puede exportar; el cargo sale como linea de gasto.</li>
+          <li>Loggro: la plantilla ya no sale con un item que no existe en Loggro.</li>
+          <li>Facturacion electronica: el alta de una empresa ya no se cae con una cedula, un RUT o una camara de comercio de mas de 3 MB.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 09 Dec 2026 11:35:15 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.8.1/flipp-setup.exe"
+        sparkle:version="4.8.1"
+        sparkle:shortVersionString="4.8.1"
+        sparkle:dsaSignature="MD0CHQCUzLogaPbzbJdFSDK57tbrl5I5jKHsrkcm8SPRAhwLYCn/+NpiPnpYgc3gZ/EOQGv8UymhIY9GtvbQ"
+        length="30627780"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.8.0 - IVA de productos regalados por empresa y lectura de facturas revisada -->
     <item>
       <title>v4.8.0 - IVA de productos regalados por empresa y lectura de facturas revisada</title>
