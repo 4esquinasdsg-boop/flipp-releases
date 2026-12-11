@@ -25,6 +25,32 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.8.2 - Exportar PDF en un solo archivo o ZIP y producto de Siigo por item -->
+    <item>
+      <title>v4.8.2 - Exportar PDF en un solo archivo o ZIP y producto de Siigo por item</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.8.2</h2>
+        <ul>
+          <li>Exportar PDF de varias facturas: ahora puedes elegir entre un solo PDF con todas o un ZIP con un PDF por factura.</li>
+          <li>Siigo: el producto de Siigo se elige en una tabla por item y la lista se actualiza desde el envio.</li>
+          <li>Siigo: la descripcion de las lineas del comprobante ya no pasa de 100 caracteres, que Siigo rechazaba.</li>
+          <li>Centros de costo: el codigo interno de un centro ya creado se puede cambiar.</li>
+          <li>Siesa: la sucursal, el tipo de proveedor, la condicion de pago y la moneda del plano de compras se pueden configurar.</li>
+          <li>World Office Cloud: el catalogo de productos y servicios entra completo.</li>
+          <li>Agentes: ChatGPT ya no aparece conectado sin estar instalado, y un cliente conectado se puede volver a conectar.</li>
+          <li>Un doble clic en una factura ya no abre el detalle dos veces.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Fri, 11 Dec 2026 00:58:31 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.8.2/flipp-setup.exe"
+        sparkle:version="4.8.2"
+        sparkle:shortVersionString="4.8.2"
+        sparkle:dsaSignature="MD0CHQDTx8MS4mUKMO1wpWNQrslXdPw3cmnqp/8ewtDOAhx9u5KA7cZGylNh4weXIzYmKHM5Kes+BsKnaZFK"
+        length="30737632"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.8.1 - Plantilla de ventas en Excel y autorrenta desde la base minima -->
     <item>
       <title>v4.8.1 - Plantilla de ventas en Excel y autorrenta desde la base minima</title>
