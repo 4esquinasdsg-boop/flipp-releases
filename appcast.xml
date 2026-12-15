@@ -25,6 +25,33 @@
     ═══════════════════════════════════════════════════════════════════════════
     -->
 
+    <!-- Version 4.8.3 - Exportacion a Mekano y nomina electronica en el listado de la DIAN -->
+    <item>
+      <title>v4.8.3 - Exportacion a Mekano y nomina electronica en el listado de la DIAN</title>
+      <description><![CDATA[
+        <h2>Novedades en la version 4.8.3</h2>
+        <ul>
+          <li>Mekano: nuevo formato de exportacion. Compras, ventas, notas credito y documento soporte salen en las columnas de la Hoja Calculo a Contable, con tipo de documento, prefijo y consecutivo.</li>
+          <li>Mekano: el plan de cuentas de Mekano se importa desde su archivo, y Flipp avisa antes de exportar si una cuenta no existe en ese plan o agrupa a otras.</li>
+          <li>Mekano: los terceros de las facturas se exportan en la plantilla de terceros.</li>
+          <li>Facturacion: el listado de la DIAN tambien baja la nomina electronica, que llega a la pestana Nomina.</li>
+          <li>Retefuente: cuando una tarifa no tiene cuenta elegida, la configuracion muestra la cuenta que usa cada concepto.</li>
+          <li>Helisa: al exportar con NIIF, el mensaje dice que documento y que linea quedaron sin cuenta o sin equivalencia.</li>
+          <li>World Office Cloud: el total de la compra se redondea por documento y el numero externo se recorta a 10 caracteres, dos causas de rechazo del archivo.</li>
+          <li>Bancos: un extracto de Bancolombia con un pago a Davivienda ya no se lee como extracto de Davivienda.</li>
+          <li>Inicio de sesion: los fallos de conexion salen con un mensaje claro en espanol.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Tue, 15 Dec 2026 01:42:04 -0500</pubDate>
+      <enclosure
+        url="https://github.com/4esquinasdsg-boop/flipp-releases/releases/download/v4.8.3/flipp-setup.exe"
+        sparkle:version="4.8.3"
+        sparkle:shortVersionString="4.8.3"
+        sparkle:dsaSignature="MD0CHQDWhG/LHrn677eckD5sitCaUPRNGNHq74QaHLbKAhxEBPcwlxdYx3tsVkkxGBHWkN6xFp0DE/oLDCoO"
+        length="30761803"
+        type="application/octet-stream" />
+    </item>
+
     <!-- Version 4.8.2 - Exportar PDF en un solo archivo o ZIP y producto de Siigo por item -->
     <item>
       <title>v4.8.2 - Exportar PDF en un solo archivo o ZIP y producto de Siigo por item</title>
